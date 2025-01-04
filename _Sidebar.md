@@ -4,6 +4,7 @@
 **업무 문서**
 * [Team Notion Workspace](https://longing-sunday-d43.notion.site/SWPP-Team-10-Workspace-2024-Fall-10ccf2472735808299caf9a1e14c9f58) ⭐️
 * [회의록 목록 (Notion)](https://longing-sunday-d43.notion.site/cde2ee5aab1747c393cfb9f105573c7b?v=7113b5511f5f44b48daea4a3068ef986)
+* [Project Task Board](https://docs.google.com/spreadsheets/d/1G8oM18IG3DOyny9poqN3uEv3KuoIOiRVZt4X9jYu5eo/edit?gid=1533464390#gid=1533464390)
 * [Team 10 Github Conventions](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-10/wiki/Team-10-Github-Collaboration-Conventions)
 * [테스트 자동 수행 Github Actions CI Manual](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-10/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99-%EC%88%98%ED%96%89-Github-Actions-CI-Manual)
 
